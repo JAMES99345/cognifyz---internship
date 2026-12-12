@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10233f">
+    <meta name="description" content="Tell Cognifyz about your next idea or challenge.">
+    <title>Let's talk | Cognifyz</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./contact.css">
+  </head>
+  <body class="contact-page-body">
+    <nav class="navbar navbar-dark contact-page-nav">
+      <div class="container">
+        <a class="navbar-brand brand" href="./index.html" aria-label="Cognifyz home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>cognifyz<span class="brand-period">.</span></span>
+        </a>
+        <a class="contact-back-link" href="./index.html">
+          <span aria-hidden="true">←</span> Back to home
+        </a>
+      </div>
+    </nav>
+
+    <main class="contact-page-main">
+      <div class="contact-page-glow contact-page-glow-one" aria-hidden="true"></div>
+      <div class="contact-page-glow contact-page-glow-two" aria-hidden="true"></div>
+      <div class="container contact-page-container">
+        <div class="row align-items-center g-5">
+          <section class="col-lg-5 contact-page-copy" aria-labelledby="contact-title">
+            <p class="eyebrow"><span class="eyebrow-line"></span> A good place to start</p>
+            <h1 id="contact-title">Let’s make your next move <span class="text-highlight">matter.</span></h1>
+            <p class="contact-page-lead">Tell us what you’re imagining, where you’re stuck, or what you’d like to make possible. We’ll take it from there—together.</p>
+
+            <div class="contact-promise">
+              <span class="contact-promise-icon" aria-hidden="true">↗</span>
+              <p><strong>A real conversation.</strong><br>Our team usually replies within one business day.</p>
+            </div>
+            <a class="contact-page-email" href="mailto:hello@cognifyz.com">hello@cognifyz.com</a>
+          </section>
+
+          <section class="col-lg-7" aria-labelledby="form-title">
+            <div class="contact-page-card">
+              <div class="contact-page-card-heading">
+                <span class="form-step">01 <span>/ 01</span></span>
+                <h2 id="form-title">Tell us a little more</h2>
+                <p>Fields marked <span aria-hidden="true">*</span> are required.</p>
+              </div>
+
+              <form id="contact-form" class="row g-3 needs-validation contact-page-form" novalidate>
+                <div class="col-md-6 form-field">
+                  <label class="form-label" for="contact-name">Your name <span aria-hidden="true">*</span></label>
+                  <input class="form-control" id="contact-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" minlength="2" maxlength="80" required>
+                  <div class="invalid-feedback">Please enter your name (at least 2 characters).</div>
+                </div>
+                <div class="col-md-6 form-field">
+                  <label class="form-label" for="contact-email">Email address <span aria-hidden="true">*</span></label>
+                  <input class="form-control" id="contact-email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" maxlength="254" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12 form-field">
+                  <label class="form-label" for="contact-topic">What can we help with? <span aria-hidden="true">*</span></label>
+                  <select class="form-select" id="contact-topic" name="topic" required>
+                    <option value="" selected disabled>Choose a topic</option>
+                    <option>Product strategy</option>
+                    <option>Experience design</option>
+                    <option>Technology</option>
+                    <option>Something else</option>
+                  </select>
+                  <div class="invalid-feedback">Please choose a topic.</div>
+                </div>
+                <div class="col-12 form-field">
+                  <div class="message-label-row">
+                    <label class="form-label" for="contact-message">Your message <span aria-hidden="true">*</span></label>
+                    <span class="message-counter" id="message-counter">0 / 2000</span>
+                  </div>
+                  <textarea class="form-control" id="contact-message" name="message" rows="5" placeholder="What are you working on? What would success look like?" minlength="20" maxlength="2000" required></textarea>
+                  <div class="invalid-feedback">Please add a message of at least 20 characters.</div>
+                </div>
+                <div class="col-12 form-field form-submit-row">
+                  <button class="btn btn-lime contact-submit" type="submit">Prepare your message <span aria-hidden="true">↗</span></button>
+                  <p class="form-send-note">Your email app will open with your message ready to send.</p>
+                </div>
+                <div class="col-12 form-field">
+                  <p class="contact-form-status" id="contact-form-status" role="status" aria-live="polite"></p>
+                </div>
+              </form>
+
+              <div class="form-sent-state" id="form-sent-state" hidden>
+                <span class="sent-check" aria-hidden="true">✓</span>
+                <h3>Your message is ready.</h3>
+                <p>Your email app should open with the details filled in. Send the email there to complete your enquiry.</p>
+                <button class="send-again" id="edit-message" type="button">Back to the form</button>
+              </div>
+            </div>
+            <p class="contact-page-footnote"><span aria-hidden="true">✳</span> No pressure, no pitch deck required. Just a first conversation.</p>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <script src="./contact.js"></script>
+  </body>
+</html>
